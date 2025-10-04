@@ -1,36 +1,92 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
 
-First, run the development server:
+# React Component Library with Storybook
+
+This project contains a React component library built with Vite, TypeScript, and Storybook. It includes three main components: Input, Toast, and SidebarMenu.
+
+### Install Dependencies
+
+```bash
+npm install
+```
+
+### Run Storybook
+
+```bash
+npm run storybook
+```
+
+Storybook will be available at `http://localhost:6006`
+
+### Run Application
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Build
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Components
 
-## Learn More
+### 1. Input Component
 
-To learn more about Next.js, take a look at the following resources:
+Smart input component with support for different types, password visibility toggle, and clearing functionality.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+#### Key Features:
+- ✅ Support for different types (text, password, email, number, tel, url)
+- ✅ Password visibility toggle with icon
+- ✅ Clear field button (appears when text is entered)
+- ✅ Error states with messages and hints
+- ✅ Different sizes (small, medium, large)
+- ✅ Style variants (default, outlined, filled)
+- ✅ Label and validation support
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+#### Screenshots:
+![Input Component - Different Types](./public/images/Screenshot%202025-10-04%20191125.png)
+![Input Component - Different Types](./public/images/Screenshot%202025-10-04%20191134.png)
+![Input Component - Different Types](./public/images/Screenshot%202025-10-04%20191143.png)
 
-## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 2. Toast Component
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Component for displaying messages with animations and automatic closing.
+
+#### Key Features:
+- ✅ Message types (success, error)
+- ✅ Automatic closing with configurable time
+- ✅ Bottom-right position
+- ✅ Show and hide animations
+- ✅ Progress bar for time display
+- ✅ Manual close option
+- ✅ Title and message support
+
+#### Screenshots:
+![Toast Component - Default](./public/images/Screenshot%202025-10-04%20191219.png)
+![Toast Component - Nested](./public/images/Screenshot%202025-10-04%20191403.png)
+![Toast Component - Complex](./public/images/Screenshot%202025-10-04%20191412.png)
+
+### 3. SidebarMenu Component
+
+Sidebar menu with nested elements and sliding animation.
+
+#### Key Features:
+- ✅ Nested menus
+- ✅ Sliding animation from the right
+- ✅ Icon and badge support for elements
+- ✅ Close on ESC or backdrop click
+- ✅ Configurable width (default 320px)
+- ✅ Disabled state support for elements
+- ✅ Active element state
+- ✅ Configurable closing on element click
+- ✅ Body scroll lock when menu is open
+- ✅ Optional menu title
+
+#### Screenshots:
+![SidebarMenu Component - Success](./public/images/Screenshot%202025-10-04%20191426.png)
+![SidebarMenu Component - Error](./public/images/Screenshot%202025-10-04%20191437.png)
+![SidebarMenu Component - Without Title](./public/images/Screenshot%202025-10-04%20191442.png)
+![SidebarMenu Component - Without Close Button](./public/images/Screenshot%202025-10-04%20191446.png)

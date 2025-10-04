@@ -1,0 +1,150 @@
+.toast {
+  position: fixed;
+  z-index: 1000;
+  max-width: 400px;
+  min-width: 300px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1), 0 4px 6px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e5e7eb;
+  overflow: hidden;
+  transform: translateX(100%);
+  opacity: 0;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.toast--visible {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.toast--exiting {
+  transform: translateX(100%);
+  opacity: 0;
+}
+
+.toast--bottom-right {
+  bottom: 20px;
+  right: 20px;
+}
+
+.toast__content {
+  display: flex;
+  align-items: flex-start;
+  padding: 16px;
+  gap: 12px;
+}
+
+.toast__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  margin-top: 2px;
+}
+
+.toast__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.toast__title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 4px;
+  line-height: 1.4;
+}
+
+.toast__message {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.4;
+}
+
+.toast__close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border: none;
+  background: none;
+  color: #9ca3af;
+  cursor: pointer;
+  border-radius: 4px;
+  flex-shrink: 0;
+  transition: all 0.2s ease-in-out;
+}
+
+.toast__close:hover {
+  color: #6b7280;
+  background-color: #f3f4f6;
+}
+
+.toast__close:focus {
+  outline: none;
+  color: #374151;
+  background-color: #f3f4f6;
+}
+
+.toast--success {
+  border-left: 4px solid #0e9a62;
+}
+
+.toast--success .toast__icon {
+  color: #0e9a62;
+}
+
+.toast--success .toast__title {
+  color: #0e9a62;
+}
+
+.toast--error {
+  border-left: 4px solid #ef4444;
+}
+
+.toast--error .toast__icon {
+  color: #ef4444;
+}
+
+.toast--error .toast__title {
+  color: #991b1b;
+}
+
+
+.toast__progress {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: #e5e7eb;
+  overflow: hidden;
+}
+
+.toast__progress-bar {
+  height: 100%;
+  background-color: currentColor;
+  animation: toast-progress linear forwards;
+}
+
+@keyframes toast-progress {
+  from {
+    width: 100%;
+  }
+  to {
+    width: 0%;
+  }
+}
+
+.toast--success .toast__progress-bar {
+  background-color: #0e9a62;
+}
+
+.toast--error .toast__progress-bar {
+  background-color: #ef4444;
+}
+

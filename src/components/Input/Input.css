@@ -1,0 +1,148 @@
+.input-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+}
+
+.input-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 4px;
+}
+
+.input-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #111827;
+  background-color: #ffffff;
+  transition: all 0.2s ease-in-out;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #0e9a62;
+  box-shadow: 0 0 0 3px rgba(14, 154, 98, 0.1);
+}
+
+.input--small {
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
+.input--medium {
+  padding: 8px 12px;
+  font-size: 14px;
+}
+
+.input--large {
+  padding: 12px 16px;
+  font-size: 16px;
+}
+
+.input--outlined {
+  border: 2px solid #d1d5db;
+  background-color: transparent;
+}
+
+.input--outlined:focus {
+  border-color: #0e9a62;
+  box-shadow: 0 0 0 3px rgba(14, 154, 98, 0.1);
+}
+
+.input--filled {
+  border: none;
+  background-color: #f3f4f6;
+  border-bottom: 2px solid #d1d5db;
+  border-radius: 6px 6px 0 0;
+}
+
+.input--filled:focus {
+  background-color: #ffffff;
+  border-bottom-color: #0e9a62;
+  box-shadow: 0 2px 0 0 #0e9a62;
+}
+
+.input--error {
+  border-color: #ef4444;
+}
+
+.input--error:focus {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.input--filled.input--error {
+  border-bottom-color: #ef4444;
+}
+
+.input--filled.input--error:focus {
+  border-bottom-color: #ef4444;
+  box-shadow: 0 2px 0 0 #ef4444;
+}
+
+.input-actions {
+  position: absolute;
+  right: 8px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.input-action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border: none;
+  background: none;
+  color: #6b7280;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.2s ease-in-out;
+}
+
+.input-action:hover {
+  color: #374151;
+  background-color: #f3f4f6;
+}
+
+.input-action:focus {
+  outline: none;
+  color: #0e9a62;
+  background-color: #eff6ff;
+}
+
+.input-action--clear:hover {
+  color: #ef4444;
+  background-color: #fef2f2;
+}
+
+.input-action--password:hover {
+  color: #0e9a62;
+  background-color: #eff6ff;
+}
+
+.input-error-message {
+  font-size: 12px;
+  color: #ef4444;
+  margin-top: 4px;
+}
+
+.input-hint {
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 4px;
+}
